@@ -25,44 +25,63 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
-
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## INPUT: 
+Step 1  
+Open autodesk fusion 360 and create new part design  
+Select part design and convert design part into hybrid <br>
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+<img width="289" height="456" alt="Screenshot 2026-10-23 214519" src="https://github.com/user-attachments/assets/5b1efe23-d330-4f72-ace9-61c357f43d5d" /> <br>
+Step 2  
+Select top view and create sketch  
+Draw a line according to the front view and use the dimensions provided in the drawing 
+including 30.3mm,14.1mm,17.6mm  
+Select circle and create circles of diameter 3mm and place it according to the dimensions 
+Select circle and create holes at the specified position  
+Add central circle of diameter 17mm  
+Apply dimensions and geometric constraints and select finish sketch <br>
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+<img width="224" height="282" alt="Screenshot 2026-10-23 214530" src="https://github.com/user-attachments/assets/6cffdb8e-b1dd-4b95-80ab-61d86c34d7d0" /> <br>
+Step 3  
+Select top view and create sketch  
+Create a circle at the centre  
+Select utilities – add -ins – scripts – add-ins and spur gear script 
+Run spur gear script to generate the gear profile  
+Enter gear values  
+Gear module : 1.125  
+Gear thickness : 3 mm  
+Root fillet radius : 0.1mm  
+Centre hole diameter : 3 mm  
+Generate the gear profile and position it at the required location 
+Select finish sketch and extrude it to 3mm <br>
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+<img width="242" height="394" alt="Screenshot 2026-10-23 214541" src="https://github.com/user-attachments/assets/72b39edd-4ce0-4925-a577-a11854d51219" /> <br>
+Step 4  
+Select top view and create sketch  
+Use line to draw arm attached to the gear profile profile Draw the 
+arm extending from gear towards the opposite circular end 
+Create a circle at free end of the arm and the distance between two hole centre is 31mm 
+Create another 3mm diameter hole at opposite end  
+Extrude it to 3mm and operation as new component  
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
-## OUTPUT:
+<img width="144" height="84" alt="Screenshot 2026-10-23 214552" src="https://github.com/user-attachments/assets/20203266-a30f-4541-bfb1-3b35222e2572" /> <br>
+Step 5  
+To create a connecting link select top view and create sketch  
+Draw a straight connecting member using a line  
+Draw circles at both ends of connecting member  
+The distance between two holes is 31mm  
+Create a circle of diameter 7mm at the one end and 3mm circle at the other end 
+Create a connecting portion between two circular ends  
+Extrude it to 3mm <br>
+
+<img width="242" height="394" alt="Screenshot 2026-10-23 214541" src="https://github.com/user-attachments/assets/1fecb466-06b5-4bf7-96d2-1fc9aa745f1a" />
+
+
+## OUTPUT
+<img width="1298" height="896" alt="Screenshot 2026-12-08 114846" src="https://github.com/user-attachments/assets/2400f3c0-c5b0-4cc4-9c1d-00a5e5f9fe25" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
