@@ -26,7 +26,6 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 ## PROCEDURE:
 
-## INPUT: 
 Step 1  
 Open autodesk fusion 360 and create new part design  
 Select part design and convert design part into hybrid <br>
@@ -76,7 +75,26 @@ Create a circle of diameter 7mm at the one end and 3mm circle at the other end
 Create a connecting portion between two circular ends  
 Extrude it to 3mm <br>
 
-<img width="242" height="394" alt="Screenshot 2026-10-23 214541" src="https://github.com/user-attachments/assets/1fecb466-06b5-4bf7-96d2-1fc9aa745f1a" />
+<img width="242" height="394" alt="Screenshot 2026-10-23 214541" src="https://github.com/user-attachments/assets/1fecb466-06b5-4bf7-96d2-1fc9aa745f1a" /> <br>
+Step 6 
+Select top view and create sketch 
+Use circle and draw the rounded base portion of the clamp 
+Draw a circle of diameter 10mm at the first end create another circle of 3mm diameter at the second end 
+Centre to centre distance is 22mm between two holes 
+Use line tool and draw the extended inlined gripping portion and inclined angle is 157.65 degree Use line and arc to complete the outer boundary of the clamp and overall length of 34.39mm Extrude it to 3mm and operation new component
+Step 7 
+Open browse panel and identify individual component 
+Use create components from bodies to separate components Place main gripper plate as base component 
+Align the gear centre hole with the mounting hole 
+Position the connecting link using corresponding circular holes
+Step 8
+Select revolute joint connecting the gear mechanism and use drive joint to rotate the gear Verify that the mechanism opens and closes without interference 
+Step 9
+Select design and drawing from design and place the isometric view 
+
+## INPUT
+
+<img width="1053" height="667" alt="Screenshot 2026-12-08 181157" src="https://github.com/user-attachments/assets/00c80191-cbba-4291-8c14-67bbea2f89de" />
 
 
 ## OUTPUT
